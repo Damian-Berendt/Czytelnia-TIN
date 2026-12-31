@@ -31,18 +31,7 @@ const okienkoMojeRezerwacje = document.getElementById("okienko-moje-rezerwacje")
 const listaMoichRezerwacji = document.getElementById("lista-moich-rezerwacji");
 const brakRezerwacji = document.getElementById("brak-rezerwacji");
 
-
-async function wczytajDane() {
-   
-    const odpowiedz = await fetch("ksiazki.json");
-    ksiazki = await odpowiedz.json();
-
-
-    const zapisaneId = localStorage.getItem("czytelnia_moje_id");
-    if (zapisaneId) {
-        mojeIdRezerwacji = JSON.parse(zapisaneId);
-    }
-
+async function pobierzRezerwacjeZBazy() {
     const snapshot = await getDocs(collection(db, "rezerwacje"));
     wszystkieRezerwacje = [];
     snapshot.forEach(function (dokument) {
@@ -50,6 +39,18 @@ async function wczytajDane() {
         dane.idDokumentu = dokument.id;
         wszystkieRezerwacje.push(dane);
     });
+}
+
+async function wczytajDane() {
+    const odpowiedz = await fetch("ksiazki.json");
+    ksiazki = await odpowiedz.json();
+
+    const zapisaneId = localStorage.getItem("czytelnia_moje_id");
+    if (zapisaneId) {
+        mojeIdRezerwacji = JSON.parse(zapisaneId);
+    }
+
+    await pobierzRezerwacjeZBazy();
 
     wyswietlKsiazki();
     aktualizujLicznik();
@@ -161,7 +162,9 @@ formularzRezerwacji.addEventListener("submit", async function (event) {
     const ksiazka = ksiazki.find(function (k) {
         return k.id === idWybranejKsiazki;
     });
-
+    
+    await pobierzRezerwacjeZBazy();
+    
     if (policzWolne(ksiazka) <= 0) {
         pokazBlad("Błąd - ktoś właśnie zarezerwował ostatnią sztukę.");
         wyswietlKsiazki();
