@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Czytelnia TIN - Rezerwacja książek</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="naglowek">
+        <div class="kontener naglowek-uklad">
+            <a href="#" class="logo">
+                <span class="logo-ikona">📖</span>
+                <span>Czytelnia TIN</span>
+            </a>
+
+            <div class="wyszukiwarka">
+                <input type="text" id="szukaj-input" placeholder="Szukaj tytułu lub autora...">
+            </div>
+
+            <button type="button" id="przycisk-moje-rezerwacje" class="przycisk-rezerwacje">
+                Moje rezerwacje
+                <span id="licznik-rezerwacji" class="licznik">0</span>
+            </button>
+        </div>
+    </header>
+
+    <main class="kontener">
+        <div class="pasek-filtrow">
+            <div class="kategorie" id="kontener-kategorii">
+                <button type="button" class="filtr aktywny" data-kategoria="Wszystkie">Wszystkie</button>
+                <button type="button" class="filtr" data-kategoria="Fantastyka">Fantastyka</button>
+                <button type="button" class="filtr" data-kategoria="Horror">Horror</button>
+                <button type="button" class="filtr" data-kategoria="Sci-Fi">Sci-Fi</button>
+                <button type="button" class="filtr" data-kategoria="Kryminał">Kryminał</button>
+                <button type="button" class="filtr" data-kategoria="Klasyka">Klasyka</button>
+            </div>
+
+            <label class="filtr-dostepne">
+                <input type="checkbox" id="tylko-dostepne">
+                Tylko dostępne
+            </label>
+        </div>
+
+        <div class="siatka-ksiazek" id="lista-ksiazek">
+     
+        </div>
+        
+        <p id="brak-wynikow" class="komunikat-pusty ukryty">
+            Nie znaleziono książek spełniających wybrane kryteria.
+        </p>
+    </main>
+
+    
+    <div id="okienko-rezerwacji" class="okienko-tlo ukryty">
+        <div class="okienko-zawartosc">
+            <button type="button" class="okienko-zamknij" data-zamknij>&times;</button>
+            <h2>Rezerwacja książki</h2>
+            <p id="okienko-tytul-ksiazki" class="okienko-tytul"></p>
+
+            <form id="formularz-rezerwacji">
+                <div class="pole-formularza">
+                    <label for="imie">Imię i nazwisko</label>
+                    <input type="text" id="imie" name="imie" required>
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="email">Adres e-mail</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="pole-formularza">
+                    <label for="data-odbioru">Planowana data odbioru</label>
+                    <input type="date" id="data-odbioru" name="dataOdbioru" required>
+                </div>
+
+                <p id="blad-rezerwacji" class="komunikat-bledu ukryty"></p>
+
+                <div class="okienko-przyciski">
+                    <button type="button" class="przycisk-anuluj" data-zamknij>Anuluj</button>
+                    <button type="submit" class="przycisk-akcji">Potwierdź rezerwację</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+    <div id="okienko-moje-rezerwacje" class="okienko-tlo ukryty">
+        <div class="okienko-zawartosc">
+            <button type="button" class="okienko-zamknij" data-zamknij>&times;</button>
+            <h2>Moje rezerwacje</h2>
+
+            <div id="lista-moich-rezerwacji"></div>
+
+            <p id="brak-rezerwacji" class="komunikat-pusty">
+                Nie masz jeszcze żadnych zarezerwowanych książek.
+            </p>
+        </div>
+    </div>
+
+    <footer class="stopka">
+        <div class="kontener">
+            <p>Czytelnia TIN &copy; 2026/2027 - Projekt na Technologie Internetu</p>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

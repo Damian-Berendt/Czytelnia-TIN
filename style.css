@@ -1,0 +1,393 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f3f3ec;
+    color: #2c2a29;
+    line-height: 1.5;
+}
+
+.kontener {
+    max-width: 1200px; 
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.ukryty {
+    display: none !important;
+}
+
+
+.naglowek {
+    background-color: white;
+    border-bottom: 1px solid #e6dfd5;
+    padding: 16px 0;
+}
+
+.naglowek-uklad {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #1f4d3a;
+    font-family: Georgia, serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.wyszukiwarka {
+    flex: 1;
+    max-width: 450px;
+}
+
+.wyszukiwarka input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 1px solid #dbd1c2;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #fcfaf7;
+}
+
+.wyszukiwarka input:focus {
+    outline: none;
+    border-color: #242322;
+    background-color: white;
+}
+
+.przycisk-rezerwacje {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background-color: white;
+    border: 1px solid #dcd3c6;
+    border-radius: 8px;
+    font-size: 15px;
+    color: black;
+    
+}
+
+.przycisk-rezerwacje:hover {
+    background-color: #f4efe6;
+    border-color:#dac19f;
+    cursor: pointer;
+}
+
+.licznik {
+    background-color: #ce513e;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 7px;
+    border-radius: 12px;
+}
+
+
+.pasek-filtrow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 28px 0;
+    gap: 15px;
+}
+
+.kategorie {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filtr {
+    padding: 8px 16px;
+    background-color: white;
+    border: 1px solid #dcd3c6;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #443f39;
+   
+}
+
+.filtr:hover {
+    background-color: #f2ece1;
+    border-color: #dac19f;
+    cursor: pointer;
+}
+
+.filtr.aktywny {
+    background-color: #1f4d3a;
+    border-color: #1f4d3a;
+    color: white;
+}
+
+.filtr-dostepne {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    cursor: pointer;
+   
+}
+
+
+.siatka-ksiazek {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+.karta {
+    background-color: white;
+    border: 1px solid #e6dfd5;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.karta-okladka {
+    background-color: #ece7de;
+    padding: 20px;
+    text-align: center;
+}
+
+.karta-okladka img {
+    width: 140px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.karta-tresc {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.karta-tytul {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.karta-autor {
+    font-size: 14px;
+    color: #443f39;
+    margin-bottom: 3px;
+}
+.karta-kategoria{
+    font-size: 13px;
+    color: #5a5148;
+    margin-bottom: 12px;
+}
+.status {
+    display: inline-block;
+    width: fit-content;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.status.dostepna {
+    background-color: #e3f1e8;
+    color: #1f4d3a;
+}
+
+.status.zajeta {
+    background-color: #f9e6e2;
+    color: #ce513e;
+}
+
+.przycisk-akcji {
+    margin-top: auto;
+    width: 100%;
+    padding: 10px;
+    background-color: #1f4d3a;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.przycisk-akcji:hover {
+    background-color: #16382a;
+    cursor: pointer;
+}
+
+.przycisk-akcji:disabled {
+    background-color: #e5dfd5;
+    color: #8c857b;
+    cursor: not-allowed;
+}
+
+.komunikat-pusty {
+    text-align: center;
+    color: #6b655e;
+    padding: 40px 0;
+    font-size: 16px;
+}
+
+
+.okienko-tlo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.okienko-zawartosc {
+    background-color: white;
+    width: 100%;
+    max-width: 460px;
+    padding: 24px;
+    border-radius: 12px;
+    position: relative;
+}
+
+.okienko-zamknij {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: #6b655e;
+    cursor: pointer;
+}
+
+.okienko-zawartosc h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 6px;
+}
+
+.okienko-tytul {
+    color: #6b655e;
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+
+.pole-formularza {
+    margin-bottom: 14px;
+}
+
+.pole-formularza label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.pole-formularza input {
+    width: 95%;
+    padding: 10px;
+    border: 1px solid #dcd3c6;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.komunikat-bledu {
+    color: #a63d2d;
+    background-color: #f9e6e2;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.okienko-przyciski {
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.przycisk-anuluj {
+    width: 100%;
+    padding: 10px;
+    background-color: #f2ece1;
+    border: 1px solid  #d6cab3;
+    color: #2c2a29;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.przycisk-anuluj:hover {
+    cursor: pointer;
+    background-color: #e5dfd5;
+    border-color: #eedab5;
+}
+
+.pozycja-rezerwacji {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #e6dfd5;
+}
+
+.rezerwacja-info{
+    font-size: 14px;
+}
+.pozycja-rezerwacji .przycisk-anuluj {
+    width: auto;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+
+.stopka {
+    border-top: 1px solid #e6dfd5;
+    padding: 20px 0;
+    text-align: center;
+    color: #77716b;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+
+@media (max-width: 768px) {
+    .naglowek-uklad {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .wyszukiwarka {
+        order: 3;
+        min-width: 100%;
+    }
+
+    .pasek-filtrow {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .siatka-ksiazek {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,218 @@
+[
+    {
+        "id": 1,
+        "tytul": "Harry Potter i Kamień Filozoficzny",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/1.jpg",
+        "wszystkieSztuki": 4,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 2,
+        "tytul": "Harry Potter i Komnata Tajemnic",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/2.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 3,
+        "tytul": "Harry Potter i Więzień Azkabanu",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/3.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 4,
+        "tytul": "Harry Potter i Czara Ognia",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/4.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 5,
+        "tytul": "Harry Potter i Zakon Feniksa",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/5.jpg",
+        "wszystkieSztuki": 2,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 6,
+        "tytul": "Harry Potter i Książę Półkrwi",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/6.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 7,
+        "tytul": "Harry Potter i Insygnia Śmierci",
+        "autor": "J.K. Rowling",
+        "kategoria": "Fantastyka",
+        "okladka": "img/7.jpg",
+        "wszystkieSztuki": 4,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 8,
+        "tytul": "Lśnienie",
+        "autor": "Stephen King",
+        "kategoria": "Horror",
+        "okladka": "img/8.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 9,
+        "tytul": "To",
+        "autor": "Stephen King",
+        "kategoria": "Horror",
+        "okladka": "img/9.jpg",
+        "wszystkieSztuki": 2,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 10,
+        "tytul": "Miasteczko Salem",
+        "autor": "Stephen King",
+        "kategoria": "Horror",
+        "okladka": "img/10.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 11,
+        "tytul": "Smętarz dla zwierzaków",
+        "autor": "Stephen King",
+        "kategoria": "Horror",
+        "okladka": "img/11.jpg",
+        "wszystkieSztuki": 2,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 12,
+        "tytul": "Drakula",
+        "autor": "Bram Stoker",
+        "kategoria": "Horror",
+        "okladka": "img/12.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 13,
+        "tytul": "Diuna",
+        "autor": "Frank Herbert",
+        "kategoria": "Sci-Fi",
+        "okladka": "img/13.jpg",
+        "wszystkieSztuki": 4,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 14,
+        "tytul": "Mesjasz Diuny",
+        "autor": "Frank Herbert",
+        "kategoria": "Sci-Fi",
+        "okladka": "img/14.jpg",
+        "wszystkieSztuki": 2,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 15,
+        "tytul": "Solaris",
+        "autor": "Stanisław Lem",
+        "kategoria": "Sci-Fi",
+        "okladka": "img/15.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 16,
+        "tytul": "Marsjanin",
+        "autor": "Andy Weir",
+        "kategoria": "Sci-Fi",
+        "okladka": "img/16.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 17,
+        "tytul": "Morderstwo w Orient Expressie",
+        "autor": "Agatha Christie",
+        "kategoria": "Kryminał",
+        "okladka": "img/17.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 18,
+        "tytul": "I nie było już nikogo",
+        "autor": "Agatha Christie",
+        "kategoria": "Kryminał",
+        "okladka": "img/18.jpg",
+        "wszystkieSztuki": 2,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 19,
+        "tytul": "Pies Baskerville'ów",
+        "autor": "Arthur Conan Doyle",
+        "kategoria": "Kryminał",
+        "okladka": "img/19.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 20,
+        "tytul": "Mężczyźni, którzy nienawidzą kobiet",
+        "autor": "Stieg Larsson",
+        "kategoria": "Kryminał",
+        "okladka": "img/20.jpg",
+        "wszystkieSztuki": 2,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 21,
+        "tytul": "Lalka",
+        "autor": "Bolesław Prus",
+        "kategoria": "Klasyka",
+        "okladka": "img/21.jpg",
+        "wszystkieSztuki": 5,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 22,
+        "tytul": "Rok 1984",
+        "autor": "George Orwell",
+        "kategoria": "Klasyka",
+        "okladka": "img/22.jpg",
+        "wszystkieSztuki": 4,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 23,
+        "tytul": "Zbrodnia i kara",
+        "autor": "Fiodor Dostojewski",
+        "kategoria": "Klasyka",
+        "okladka": "img/23.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    },
+    {
+        "id": 24,
+        "tytul": "Mistrz i Małgorzata",
+        "autor": "Michaił Bułhakow",
+        "kategoria": "Klasyka",
+        "okladka": "img/24.jpg",
+        "wszystkieSztuki": 3,
+        "liczbaRezerwacji": 0
+    }
+]
