@@ -370,16 +370,25 @@ body {
 @media (max-width: 768px) {
     .naglowek-uklad {
         flex-wrap: wrap;
-        gap: 12px;
+        gap: 10px;
     }
 
     .logo {
-        font-size: 20px;
+        font-size: 18px;
+        gap: 6px;
+    }
+
+    .przycisk-rezerwacje {
+        padding: 7px 10px;
+        font-size: 13px;
+        gap: 6px;
+        white-space: nowrap;
     }
 
     .wyszukiwarka {
         order: 3;
-        min-width: 100%;
+        flex: 0 0 100%;
+        max-width: 100%;
     }
 
     .pasek-filtrow {
